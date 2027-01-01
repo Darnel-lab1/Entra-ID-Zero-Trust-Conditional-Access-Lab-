@@ -23,6 +23,7 @@ Key Takeaways
 • Enforcing MFA without blocking legacy authentication leaves an authentication bypass open via older mail protocols.
 • Always validate Conditional Access changes using Report-only mode and the What If evaluation tool prior to enforcement.
 ## Lab Screenshots
+
 ### 1. Conditional Access Policy Simulation (What If Tool)
 ![What If Evaluation](What%20if%20tool%20attempt%201%20.png)
 
@@ -31,3 +32,7 @@ Key Takeaways
 
 ### 3. Sign-In Log Policy Audit
 ![Sign-in Log Verification](Sign%20in%20log%20Results%20.png)
+
+### 4. Policy Enforcement & Confirmation
+![Policy Confirmation](Confirmation1.png)
+![Enabled MFA](Enabled%20MFA%202%20.png)
