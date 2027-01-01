@@ -31,8 +31,8 @@ Key Takeaways
 ![MFA Enforcement Prompt](MFA%20Confirmation%20attempt%202%20.png)
 
 ### 3. Sign-In Log Policy Audit
-### 3. Sign-In Log Policy Audit
 ![Sign-in Log Verification](https://github.com)
+
 
 ### 4. Policy Enforcement & Confirmation
 ![Policy Confirmation](Confirmation1.png)
