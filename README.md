@@ -23,6 +23,9 @@ Key Takeaways
 • Enforcing MFA without blocking legacy authentication leaves an authentication bypass open via older mail protocols.
 • Always validate Conditional Access changes using Report-only mode and the What If evaluation tool prior to enforcement.
 ## Lab Screenshots
+### 🛡️ Emergency Access & Operational Considerations
+* **Break-Glass Exclusion Rationale:** Excluding emergency administrative accounts from Conditional Access prevents complete tenant lockouts during MFA provider outages or misconfigured policy rollouts. Per **Microsoft security best practices**, production tenants should maintain **at least two cloud-only emergency access accounts** (`*.onmicrosoft.com`) protected by strong, separate credentials and monitored via automated sign-in alerts.
+* **Licensing & Governance Guardrails:** Enforcing Conditional Access requires **Microsoft Entra ID P1 or P2** licensing, and policy exclusion groups must be tightly audited so standard users are never inadvertently added to an exclusion list.
 
 ### 1. Conditional Access Policy Simulation (What If Tool)
 ![What If Evaluation](What%20if%20tool%20attempt%201%20.png)
